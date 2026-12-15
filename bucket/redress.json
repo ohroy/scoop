@@ -1,10 +1,10 @@
 {
-    "version": "1.2.107",
+    "version": "1.2.108",
     "license": "AGPL-3.0",
     "homepage": "https://github.com/goretk/redress",
-    "url": "https://github.com/goretk/redress/releases/download/v1.2.107/redress-v1.2.107-windows.zip",
-    "extract_dir": "redress-v1.2.107",
-    "hash": "19cb5029c2a371eaa6a129bca1bf05be8d47b06d006e54529a46e8795b27226a",
+    "url": "https://github.com/goretk/redress/releases/download/v1.2.108/redress-v1.2.108-windows.zip",
+    "extract_dir": "redress-v1.2.108",
+    "hash": "9c97c9e515025b3999e6d594fc4adddd1701e9df7f6b81f9dd5c4bdba860dee2",
     "bin": "redress.exe",
     "checkver": "github",
     "autoupdate": {
